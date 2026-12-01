@@ -9,6 +9,19 @@ Turn raw data into reliable insights with **Data Cleaner Pro** — a desktop app
 [![Status](https://img.shields.io/badge/Status-Stable-success.svg)](https://github.com/Nitinshukla603/Data-Cleaner-Pro/releases)
 
 ---
+## 📸 Application Screenshots
+
+### 1. Application Overview
+![Overview](01-overview.webp)
+
+### 2. Data Preview
+![Data Preview](02-data-preview.webp)
+
+### 3. Data Cleaning
+![Data Cleaning](03-clean-data.webp)
+
+### 4. Data Visualization
+![Visualization](04-visualize.webp)
 
 ## ✨ Features
 
